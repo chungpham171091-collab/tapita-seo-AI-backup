@@ -20,7 +20,7 @@ steps:
 - agent: seo-auditor
   task: |-
     Kết quả bước trước: {{prev}}
-    Đọc lại toàn bộ bài mới từ đầu. Kiểm đúng ngôn ngữ thị trường đích, harry-reference-check cho link và số liệu (chạy trước), skill compliance của khách (chế độ Audit), và mọi feedback đã được xử lý. Ghi review_fb.md vào thư mục run.
+    Đọc lại toàn bộ bài mới từ đầu. Kiểm đúng ngôn ngữ thị trường đích, skill kiểm nguồn ghi ở skill_reference trong PROJECT.md (trống thì harry-reference-check) cho link và số liệu (chạy trước), skill compliance của khách (chế độ Audit), và mọi feedback đã được xử lý. Ghi review_fb.md vào thư mục run.
     Cập nhật RUN.md: python tools/seo_ops.py set-run <thư mục run> workflow=<slug workflow này> status=waiting "next_step=Người: duyệt bản mới; duyệt thì chép vào Projects/<slug>/deliverables/ và đặt status=approved" (không chạy được lệnh thì sửa tay khối đầu RUN.md), thêm tên file vừa tạo vào mục "File trong run này", rồi chạy python tools/seo_ops.py build.
     Dòng đầu tiên của câu trả lời luôn là `Khách: <slug>`.
     Trả lời đúng 3 dòng:

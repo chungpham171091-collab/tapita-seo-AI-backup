@@ -1,0 +1,6 @@
+[
+ {"id": "live-access", "question": "Cung cấp bản export live hoặc mở lại collection và 4 hose khi Cloudflare hết chặn?", "why": "Trang TMF trả 429 nên Gate 1 (Fact Sheet live, giá, tồn kho, rating, số sản phẩm) chưa đạt", "options": ["Gửi file export collection và sản phẩm mới", "Chạy lại sau vài phút"], "answer_type": "choice"},
+ {"id": "collection-title", "question": "Duyệt đổi title collection để chứa 'Truck Mount Solution Hose'?", "why": "Title live 'Carpet Cleaning Hose Replacement - TMF Store' không có từ khóa chính", "options": ["Đổi như đề xuất trong outline", "Giữ nguyên title"], "answer_type": "choice"},
+ {"id": "product-vs-collection", "question": "Chốt ranh giới: 'solution hose 100 ft' thuộc product hay collection?", "why": "keyword_mapping ghi TRÙNG: nhóm 100 ft hợp cả collection này lẫn product hydro-force-pro-solution-hose-100-feet", "options": ["Collection giữ 'truck mount solution hose', product giữ '100 ft'", "Điều chỉnh mapping"], "answer_type": "choice"},
+ {"id": "blogs", "question": "Có bài blog nào về solution hose đủ 300 từ để làm Related Blogs không?", "why": "Không bài nào trong whitelist nói về solution hose; 3 ứng viên chưa đo", "options": ["Cho phép đo 3 bài ứng viên", "Gửi URL bài khác"], "answer_type": "text"}
+]

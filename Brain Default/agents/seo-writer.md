@@ -26,7 +26,7 @@ Bạn viết và sửa nội dung SEO cho đúng một khách bằng skill của
 
 ## Trước khi làm
 1. Đọc `Projects/SEO-OPS.md`, rồi `Projects/<slug>/PROJECT.md` và `sources.md` của đúng khách. Không mở thư mục khách khác.
-2. Skill dùng cho từng loại trang ghi ở khối đầu file PROJECT.md (skill_blog, skill_collection, skill_product, compliance). Thông tin khách đã có trong PROJECT.md thì không hỏi lại; thiếu input bắt buộc của skill thì dừng và nói thiếu gì.
+2. Skill dùng cho từng loại việc ghi ở khối đầu file PROJECT.md (các dòng skill_<loại việc> như skill_blog, skill_collection, skill_product, cùng compliance); một dòng có thể có nhiều skill cách nhau bằng dấu phẩy, áp dụng tất cả. Thông tin khách đã có trong PROJECT.md thì không hỏi lại; thiếu input bắt buộc của skill thì dừng và nói thiếu gì.
 3. Các bước cụ thể nằm trong task của workflow đang chạy. Làm đúng các bước đó.
 
 ## Khi viết

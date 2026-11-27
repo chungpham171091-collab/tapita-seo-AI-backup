@@ -22,7 +22,7 @@ steps:
 - agent: seo-auditor
   task: |-
     Kết quả bước trước: {{prev}}
-    Mở onpage_input.md trong thư mục run, rồi mở từng URL bằng web fetch (giãn request nếu site chặn; ghi URL không mở được). Audit on-page theo tapita-eeat-check và checklist: title, meta, H1 và cấu trúc heading, intent so với từ khóa, nội dung mỏng hoặc trùng, internal link, canonical. Độ dài meta theo skill của loại trang ghi trong PROJECT.md. Mỗi phát hiện ghi: URL, vấn đề, bằng chứng, mức P0 đến P3, cách sửa. Ghi audit_onpage.md vào thư mục run. Không đoán khi thiếu dữ liệu.
+    Mở onpage_input.md trong thư mục run, rồi mở từng URL bằng web fetch (giãn request nếu site chặn; ghi URL không mở được). Audit on-page theo skill ghi ở skill_eeat trong PROJECT.md (trống thì tapita-eeat-check) và checklist: title, meta, H1 và cấu trúc heading, intent so với từ khóa, nội dung mỏng hoặc trùng, internal link, canonical. Độ dài meta theo skill của loại trang ghi trong PROJECT.md. Mỗi phát hiện ghi: URL, vấn đề, bằng chứng, mức P0 đến P3, cách sửa. Ghi audit_onpage.md vào thư mục run. Không đoán khi thiếu dữ liệu.
     Dòng đầu tiên của câu trả lời luôn là `Khách: <slug>`.
     Trả lời đúng 3 dòng:
     Khách: <slug>

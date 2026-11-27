@@ -336,10 +336,10 @@ def cmd_check():
             errors.append("%s/PROJECT.md: slug '%s' differs from the folder name" % (rel, fields["slug"]))
         if fields.get("stage") and fields["stage"] not in STAGES:
             errors.append("%s/PROJECT.md: stage '%s' is not one of %s" % (rel, fields["stage"], ", ".join(sorted(STAGES))))
-        for key in PROJECT_SKILL_FIELDS:
-            value = fields.get(key, "")
-            if value and value not in skills:
-                errors.append("%s/PROJECT.md: %s '%s' is not in skills/" % (rel, key, value))
+        for key in [k for k in fields if k == "compliance" or re.match(r"^skill_[a-z0-9_]+$", k)]:
+            for value in [v.strip() for v in fields.get(key, "").split(",") if v.strip()]:
+                if value not in skills:
+                    errors.append("%s/PROJECT.md: %s '%s' is not in skills/" % (rel, key, value))
         if fields.get("test_data") == "yes":
             if (folder / "HYPOTHESIS.md").is_file():
                 left = hypothesis_files(folder)

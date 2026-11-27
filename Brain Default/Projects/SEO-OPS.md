@@ -17,7 +17,8 @@
 
 ## 3. Tác vụ và skill
 - Danh sách tác vụ, đầu vào một dòng và skill được gọi: `Projects/CATALOG.md` (tự sinh từ `workflows/`).
-- Skill của từng khách (blog, collection, sản phẩm, compliance) ghi ở khối đầu file PROJECT.md của khách. Agent gọi đúng skill đó và làm theo skill, không chép lại nội dung skill.
+- Skill của từng khách ghi ở khối đầu file PROJECT.md: mỗi dòng `skill_<loại việc>` cho một loại việc (loại việc là dòng task trong RUN.md, ví dụ blog, collection, product, refresh, planning, tech, report, offpage, geo, links), `skill_eeat` và `skill_reference` cho bước QA, `compliance` cho kiểm claim. Một dòng có thể có nhiều skill cách nhau bằng dấu phẩy: áp dụng tất cả, theo thứ tự ghi. Mọi workflow, kể cả workflow không nhắc tên skill, phải xem dòng `skill_<loại việc>` của việc đang làm và áp dụng nếu có. Agent gọi đúng skill đó và làm theo skill, không chép lại nội dung skill.
+- Phần chữ của PROJECT.md theo khung của template: chữ còn trong [ ] là chưa điền, không dùng như thông tin thật.
 
 ## 4. Run và deliverables
 - Mỗi lượt chạy một tác vụ: `Projects/<slug>/runs/YYYY-MM-DD_<task>_<topic>/`, có `RUN.md` theo `Projects/_templates/RUN.md` (status, owner, đầu vào, bước kế tiếp). Tạo bằng `python tools/seo_ops.py new-run`, đổi trạng thái bằng `python tools/seo_ops.py set-run`. Mọi file của lượt chạy nằm trong thư mục đó. Bản sửa có hậu tố `_v2`, không ghi đè bản cũ.

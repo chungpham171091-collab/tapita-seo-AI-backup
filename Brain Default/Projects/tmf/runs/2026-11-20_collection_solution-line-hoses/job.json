@@ -1,0 +1,100 @@
+{
+ "playbook": "collection",
+ "stage": "outline",
+ "values": {
+  "collection_url": "https://shop.truckmountforums.com/collections/high-pressure-solution-line-hoses",
+  "main_keyword": "truck mount solution hose",
+  "secondary_keywords": "carpet cleaning solution hose, high pressure solution hose, solution hose for truck mount, solution hose quick connect",
+  "topic": "solution-line-hoses",
+  "notes": "intent: commercial; top sellers: top-sellers_high-pressure-solution-line-hoses.csv"
+ },
+ "created": "2026-11-20 17:27",
+ "by": "Harry",
+ "history": [
+  {
+   "stage": "outline",
+   "title": "Strategy and outline",
+   "kind": "ai",
+   "at": "2026-11-20 17:30",
+   "by": "AI",
+   "result": "needs attention",
+   "workflow": "seo-content-writing",
+   "wf_run": "8a88b6f602e046adbd9f545da6f6dfb0",
+   "message": "Khách: tmf\nRun: Projects/tmf/runs/2026-11-20_collection_solution-line-hoses\nFile: outline.md (kèm needs.json). Đầu file gắn cờ \"CHƯA CÓ SERP THẬT\" và \"GATE 1 CHƯA ĐẠT\": trang TMF trả 429 và web fetch của đối thủ bị chặn. Fact Sheet lấy từ file export giả định.\nĐang dừng ở: Step 4 của skill shopify-collection-seo-tmf (strategy report A-G và outline), chờ duyệt trước khi viết.\nCâu hỏi cần người duyệt: (1) Gửi export live hoặc cho chạy lại khi hết chặn để đối chiếu giá, tồn kho và rating? (2) Đổi title collection để chứa \"Truck Mount Solution Hose\"? (3) \"solution hose 100 ft\" thuộc product hay collection (mapping đang ghi TRÙNG)? (4) Đo 3 blog ứng viên làm Related Blogs, vì chưa có bài hose nào đủ chuẩn?",
+   "checks": [
+    {
+     "label": "Output outline.md",
+     "ok": true,
+     "detail": "outline.md"
+    },
+    {
+     "label": "Real SERP research",
+     "ok": false,
+     "detail": "flagged: no real SERP"
+    }
+   ],
+   "started_by": "Harry"
+  },
+  {
+   "stage": "outline",
+   "title": "Strategy and outline",
+   "kind": "ai",
+   "at": "2026-11-20 17:38",
+   "by": "Harry",
+   "result": "answered",
+   "note": "Cung cấp bản export live hoặc mở lại collection và 4 hose khi Cloudflare hết chặn?; Duyệt đổi title collection để chứa 'Truck Mount Solution Hose'?; Chốt ranh giới: 'solution hose 100 ft' thuộc product hay collection?; Có bài blog nào về solution hose đủ 300 từ để làm Related Blogs không?"
+  },
+  {
+   "stage": "outline",
+   "title": "Strategy and outline",
+   "kind": "ai",
+   "at": "2026-11-20 17:39",
+   "by": "AI",
+   "result": "needs attention",
+   "workflow": "seo-content-writing",
+   "wf_run": "cc13b4a7c6504baa9fabf4936b0b93ae",
+   "message": "Khách: tmf\nRun: Projects/tmf/runs/2026-11-20_collection_solution-line-hoses\nFile: outline.md (kèm needs.json). Gate 1 vẫn chưa đạt: mở lại collection TMF vẫn 429, nên Fact Sheet vẫn từ export giả định.\nĐang dừng ở: Step 4 của skill shopify-collection-seo-tmf (strategy report A-G và outline). Đã đưa 4 quyết định của Harry vào outline: đổi title, ranh giới collection/product, bỏ Related Blogs.\nCâu hỏi cần người duyệt: Gửi file export live (collection và 4 hose) hoặc chạy lại sau ít nhất 10 phút, rồi duyệt outline để chạy seo-content-draft?",
+   "checks": [
+    {
+     "label": "Output outline.md",
+     "ok": true,
+     "detail": "outline.md"
+    },
+    {
+     "label": "Real SERP research",
+     "ok": false,
+     "detail": "flagged: no real SERP"
+    }
+   ],
+   "started_by": "Harry"
+  }
+ ],
+ "feedback": [],
+ "attention": {
+  "reason": "The workflow finished but 1 check(s) failed.",
+  "checks": [
+   {
+    "label": "Output outline.md",
+    "ok": true,
+    "detail": "outline.md"
+   },
+   {
+    "label": "Real SERP research",
+    "ok": false,
+    "detail": "flagged: no real SERP"
+   }
+  ],
+  "decisions": [
+   {
+    "id": "live-export",
+    "question": "Gửi file export live (collection và 4 hose) hoặc cho chạy lại sau khi Cloudflare hết chặn?",
+    "why": "Chạy lại ngày 2026-11-20: collection TMF vẫn trả 429 (Retry-After 60, thử 2 lần), Gate 1 chưa đạt, giá, tồn kho, rating và 10/14 sản phẩm chưa đối chiếu live",
+    "options": [
+     "Gửi file export collection và sản phẩm mới",
+     "Chạy lại sau ít nhất 10 phút"
+    ],
+    "answer_type": "file"
+   }
+  ]
+ }
+}
