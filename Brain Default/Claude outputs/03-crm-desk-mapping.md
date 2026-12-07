@@ -15,7 +15,7 @@
 | Ngành | `Business_Industry`, `PB_Business_Description`, `PB_Target_Customer` |
 | SEO & Speed | `Schema_App_Status`, `Schema_Plan`, `Schema_Plan_Amount`, `SEO_Features_Enabled`, `SEO_Upgrade_Time`, `SEO_Downgrade_Time` |
 | AI Blog | `Tapita_App_Status`, `Tapita_Plan`, `Plan_Amount` |
-| SeoKit | `SeoKit_App_Status`, `SeoKit_Plan`, `SeoKit_Plan_Amount` |
+| SeoKit (app thu tiền dịch vụ; đang trả phí = khách dịch vụ hiện tại, không chào) | `SeoKit_App_Status`, `SeoKit_Plan`, `SeoKit_Plan_Amount` |
 | Google Feed | `Google_Feed_App_Status`, `Google_Feed_Plan`, `Google_Feed_Connect_Status` |
 | Grouptify | `Grouptify_App_Status`, `Grouptify_Plan`, `Grouptify_Plan_Amount`, `Grouptify_Number_of_Product_Groups`, `Grouptify_Total_Products`, `GBundle_*`, `GSizechart_*`, `GSwatch_*` |
 | Dịch vụ đang dùng | `SEO_Service`, `GEO_Service`, `Ad_Service`, `Website_Development` |

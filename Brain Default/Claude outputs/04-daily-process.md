@@ -3,16 +3,16 @@
 ## Tổng quan
 | Khi nào | Ai | Làm gì | Kết quả ở đâu |
 | --- | --- | --- | --- |
-| Mỗi sáng, tự chạy (scheduled task) | Claude | Xử lý lead mới, kiểm trả lời, soạn follow-up đến hạn | Bảng Sales Board + thông báo |
+| Mỗi sáng khoảng 11:30, tự chạy (list thường về 8:00 đến 11:00) | Claude | Xử lý lead mới, kiểm trả lời, soạn follow-up đến hạn | Bảng Sales Board + thông báo |
 | Sau đó ~15 phút | Keenan | Duyệt nháp, gọi lead hạng A | Chat với Claude hoặc Desk |
 | Khi khách trả lời | Claude soạn, Keenan duyệt | Trả lời, làm proposal | Desk ticket + Deal |
 | Thứ Sáu | Claude | Tổng kết tuần | Bảng + chat |
 
 ## A. Xử lý lead mới (mỗi sáng)
-1. Lấy file lead của ngày (nguồn: [CẦN XÁC NHẬN: email / Drive / tải lên chat]).
-2. Gộp các dòng cùng store (`Shopify URL`). Một store, một lead.
+1. Lấy Google Sheet `tapita-sales-opportunities-<D-Mon-YYYY>` (ngày = hôm qua theo UTC, ví dụ `tapita-sales-opportunities-6-Dec-2026`) trong folder **Sales** (ID `1GZiMyWF9rLvEipxO4W3xs7SRfCxEVZZo`, chỉ đọc). Tìm: `parentId = '1GZiMyWF9rLvEipxO4W3xs7SRfCxEVZZo'`, sắp `modifiedTime desc`. Giờ file về thực tế dao động (tuần 3-6/12/2026: 8:12, 9:31, 10:59, 14:52 giờ VN), nên chạy lúc 11:30. Chưa có file thì báo Keenan và xử lý phần follow-up còn lại; lần chạy sau tự nhặt các file ngày chưa xử lý (so với ghi chú "Đã xử lý list ngày …" trong báo cáo trước).
+2. Mỗi dòng đã là một store (khoá `.myshopify.com`), đã có gói và lời chào. File cũ dạng nhiều dòng một store thì gộp theo `Shopify URL`.
 3. Với mỗi store: tìm Account theo `Shopify_URL` / `Shopify_Storeid`; lấy Contacts; tìm Deal đang mở; tìm ticket Desk theo email store.
-4. Áp `02-lead-scoring.md`: loại, chấm, xếp hạng, gán gói.
+4. Áp `02-lead-scoring.md`: loại, chấm, xếp hạng. Với hạng A và B, làm bước "Kiểm 2 phút" (mở site, xác nhận ngành và tín hiệu) trước khi soạn.
 5. Hạng A, B, C chưa có Deal mở: **tạo Deal** Stage = New, Deal_Heat theo hạng, Next_Step = việc tiếp theo, Owner = Keenan.
 6. Soạn lời chào đầu theo `05-email-templates.md` thành **nháp trên Desk** (ticket outbound, chưa gửi). Hạng A: soạn kèm gợi ý gọi hoặc nhắn trực tiếp.
 7. Cập nhật bảng và gửi Keenan bản tóm tắt: số lead mới, số bị loại và lý do, top 5 hạng A, số nháp chờ duyệt.
